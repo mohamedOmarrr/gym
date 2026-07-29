@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+        /* .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        } */
+        body {
+            background-color: #faf8ff;
+            color: #131b2e;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+          
+            box-shadow: 0 4px 12px rgba(0, 62, 199, 0.04);
+        }
+        main h1 .block {
+            display: block;
+            margin-left: 200px;
+        }
+
+        /* nav links active section ===========================>*/
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+
+        nav a .btn {
+            @apply text-on-surface-variant
+        }
+        nav a .btn.activeBtn {
+            @apply text-primary font-bold bg-primary-container/10 border-r-4 border-primary
+        }
+
+        /* fliter member table ========================>*/
+
+        .Member button .normalBtn {
+            @apply text-on-surface-variant
+        }
+        .Member button .normalBtn.activeBtn {
+            @apply bg-primary text-on-primary
+        }
+
+
+
+@layer utilities {
+ 
+  @media (max-width: 600px) {
+    .scrollbar-none::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-none {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  }
+}
+
+#chipRow {
+  scrollbar-gutter: stable; 
+}
+
+
+        
+
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    vertical-align: middle;
+  }
+  .dark {
+    --bg-dark-main: #1e2230;
+    --bg-dark-nav: #262b3a;
+    --bg-dark-sub: #dcdcf5;
+    --bg-dark-card: #525268;
+    --bg-dark-mincards: #626277;
+    --bg-dark-container: #2b3659;
+    --bg-dark-header: #495579;
+    --bg-dark-title: #d1d69d;
+    --bg-dark-lite: #e8f8d2;
+    --text-dark-title: #ffffff;
+    --text-dark-body: #e2e5f5;
+    --border-dark: #2e3856;
+  }
+     
+        .bento-item {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .bento-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(0, 62, 199, 0.1);
+        }
+        
+
+@media (max-width: 740px) {
+  .custom-scrollbar-container {
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+  }
+  .custom-scrollbar-container::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+@media (min-width: 741px) {
+  .custom-scrollbar-container::-webkit-scrollbar {
+    height: 6px; /* للسكرول الأفقي بنستخدم height مش width */
+  }
+  .custom-scrollbar-container::-webkit-scrollbar-track {
+    background: transparent; 
+  }
+  .custom-scrollbar-container::-webkit-scrollbar-thumb {
+    background: #c3c5d9; 
+    border-radius: 10px;
+  }
+  .custom-scrollbar-container::-webkit-scrollbar-thumb:hover {
+    background: #003ec7;
+  }
+
+  .custom-scrollbar-container::-webkit-scrollbar-button {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+}
+
+
+       
+
+
+
